@@ -1,6 +1,6 @@
 # Hi, I'm Yusuf! 👋
 
-I am a 3rd-year Computer Engineering student and a passionate aspiring mobile app developer. I specifically focus on developing modern, user-friendly applications in the **Android** ecosystem using **Kotlin**.
+I am a 4th-year Computer Engineering student and a passionate aspiring mobile app developer. I specifically focus on developing modern, user-friendly applications in the **Android** ecosystem using **Kotlin**.
 
 ### 🛠️ Technologies and Tools
 * **Languages:** Java, Kotlin, C, C++, C#
